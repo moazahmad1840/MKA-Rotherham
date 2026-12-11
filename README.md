@@ -26,11 +26,11 @@ Open the local URL printed by Vite (usually http://localhost:5173).
 ## Publish on GitHub Pages
 
 1. Create a new GitHub repository and upload these project files.
-2. In `vite.config.js`, change `base: "/"` to `base: "/YOUR-REPOSITORY-NAME/"` (for example `base: "/tarbiyyat-tracker/"`).
+2. In `vite.config.js`, change `base: "/"` to `base: "/tarbiyyat-tracker/"` (for example `base: "/tarbiyyat-tracker/"`).
 3. In `package.json`, add this field at the top level:
 
    ```json
-   "homepage": "https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY-NAME/"
+   "homepage": "https://moazahmad1840.github.io/tarbiyyat-tracker/"
    ```
 
 4. Run:
